@@ -1,4 +1,4 @@
-# Proyecto 2 – Semana 4: Módulo de Modelo (Lógica de Negocio)
+# Proyecto 2 
 
 Código base estructurado del **Modelo** (patrón MVC) y pruebas unitarias independientes para el *Simulador para diseño y establecimiento de enlaces de una red de telecomunicaciones basado en sistemas satelitales*.
 
